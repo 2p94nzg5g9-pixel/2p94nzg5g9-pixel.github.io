@@ -5,10 +5,8 @@
 ## 主なページ
 
 - `/`：公開中のアプリ一覧。各アプリの詳細ページへ移動
-- `/apps/kuronumberlog/`：黒ナンバー記録簿の機能紹介・無料とPro・サポート・問い合わせ先
 - `/support/`：サポート一覧
-- `/apps/kuronumberlog/support.html`：基本操作・FAQ・バックアップ・問い合わせ
-- `/apps/kuronumberlog/privacy.html`：黒ナンバー記録簿のプライバシーポリシー
+- `/apps/komugi-timer/support.html` と `/apps/komugi-timer/privacy.html`：こむぎタイマーの案内
 - `/contact/`：問い合わせメールの作成（サイトからの自動送信はありません）
 - `/about/`：個人開発について
 - `/support.html`、`/privacy.html`：既存の「レシまも」向け旧URL。本文を維持しています。
@@ -20,7 +18,6 @@
 - `assets/js/support.js`：サポート本文内のキーワード検索（ブラウザ内のみ）
 - `assets/js/main.js`：モバイルメニュー、テーマ切替、メール・ストアリンク
 - `assets/js/config.js`：運営名・問い合わせ先・App Store URLの設定
-- `assets/images/apps/kuronumberlog/`：正式なアプリアイコン、ストア制作に使った実画面のサンプル
 - `assets/images/og-image.png`：共有用画像
 
 見出し・ナビゲーション・フッターは静的HTMLです。サイト名を変更するときは各HTMLの表記も更新してください。ストアリンクには実URLが入っており、JavaScriptがなくても移動できます。テーマの保存先はブラウザのローカルストレージのみです。広告、解析、外部フォント、送信フォームは追加していません。
