@@ -9,7 +9,6 @@
 - `/apps/komugi-timer/support.html` と `/apps/komugi-timer/privacy.html`：こむぎタイマーの案内
 - `/contact/`：問い合わせメールの作成（サイトからの自動送信はありません）
 - `/about/`：個人開発について
-- `/support.html`、`/privacy.html`：既存の「レシまも」向け旧URL。本文を維持しています。
 
 ## 共通ファイル
 

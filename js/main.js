@@ -16,7 +16,7 @@
   });
 
   document.querySelectorAll("[data-app-store-url]").forEach((link) => {
-    const appId = link.dataset.appId || "reshimamo";
+    const appId = link.dataset.appId;
     const url = config.appStoreUrls?.[appId];
     if (url) {
       link.href = url;
